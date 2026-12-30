@@ -56,11 +56,7 @@ I'm an aspiring Software Engineer interested in building practical software solu
 - Practicing Java programming concepts.
 - Working with object-oriented programming and fundamental programming problems.
 
-### 4. Python Programming Lab
-**Python**
 
-- Practicing Python programming fundamentals.
-- Developing familiarity with Python syntax and problem-solving.
 
 ---
 
